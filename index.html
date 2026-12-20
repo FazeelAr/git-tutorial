@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find your next unforgettable escape with Roam, a thoughtfully curated travel guide.">
+  <title>Roam — Find your somewhere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Roam home"><span class="brand-mark">r</span>roam<span class="brand-period">.</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#destinations">Destinations</a>
+      <a href="#story">Our story</a>
+      <a href="#newsletter">Journal</a>
+    </nav>
+    <a class="header-cta" href="#destinations">Plan your escape <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" alt="A quiet alpine lake reflecting mountains at sunrise">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A little further, a lot more you</p>
+        <h1 id="hero-title">Find your<br>somewhere<span class="hero-period">.</span></h1>
+        <p class="hero-copy">The best trips don’t just take you places.<br>They bring you back to yourself.</p>
+        <a class="button button-light" href="#destinations">Explore destinations <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-note"><span class="note-dot"></span> For the days you’ll talk about forever</div>
+      <div class="hero-index"><span>01</span> / 04</div>
+    </section>
+
+    <section class="intro section-wrap" id="story">
+      <div class="intro-label"><span>01 — The feeling</span></div>
+      <div class="intro-copy">
+        <h2>Less itinerary.<br><em>More instinct.</em></h2>
+        <div class="intro-description">
+          <p>There’s a version of travel that feels like you. A slow morning in a new city. The long way to the coast. One more night because you’re not ready to leave.</p>
+          <a class="text-link" href="#destinations">A different kind of travel guide <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="destinations section-wrap" id="destinations">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow eyebrow-dark">A good place to start</p>
+          <h2>Somewhere <em>calling.</em></h2>
+        </div>
+        <a class="text-link all-destinations" href="#newsletter">All destinations <span aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="destination-grid">
+        <a class="destination-card destination-card-tall" href="#newsletter">
+          <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Whitewashed buildings overlooking the blue sea in Santorini" loading="lazy">
+          <span class="card-number">01 / GREECE</span>
+          <span class="card-caption"><span><strong>Slow days in Santorini</strong><small>Salt air, long lunches, no plans</small></span><span class="card-arrow" aria-hidden="true">↗</span></span>
+        </a>
+        <a class="destination-card destination-card-short" href="#newsletter">
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="A lantern-lit traditional street in Kyoto" loading="lazy">
+          <span class="card-number">02 / JAPAN</span>
+          <span class="card-caption"><span><strong>Kyoto, after the rain</strong><small>Quiet streets &amp; little rituals</small></span><span class="card-arrow" aria-hidden="true">↗</span></span>
+        </a>
+        <a class="destination-card destination-card-tall" href="#newsletter">
+          <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Colorful Italian villages along the Cinque Terre coastline" loading="lazy">
+          <span class="card-number">03 / ITALY</span>
+          <span class="card-caption"><span><strong>The long way to Liguria</strong><small>One more village, one more gelato</small></span><span class="card-arrow" aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <div class="quote-inner">
+        <p class="eyebrow">A note to take with you</p>
+        <blockquote>“The world is big and I want to have a good look at it before it gets dark.”</blockquote>
+        <span class="quote-credit">— John Muir</span>
+      </div>
+    </section>
+
+    <section class="newsletter section-wrap" id="newsletter">
+      <div>
+        <p class="eyebrow eyebrow-dark">A postcard, every now and then</p>
+        <h2>Good places.<br><em>Good stories.</em></h2>
+      </div>
+      <div class="newsletter-form-wrap">
+        <p>Our occasional note on going somewhere, staying a little longer, and finding the good stuff in between.</p>
+        <form class="newsletter-form" action="#" method="get">
+          <label class="sr-only" for="email">Your email address</label>
+          <input id="email" name="email" type="email" placeholder="Your email address" required>
+          <button type="submit" aria-label="Subscribe">↗</button>
+        </form>
+        <span class="form-note">No noise, just the occasional good thing.</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="#"><span class="brand-mark">r</span>roam<span class="brand-period">.</span></a>
+    <span>Go where you feel most alive.</span>
+    <span>© 2025 Roam Travel Co.</span>
+  </footer>
+</body>
+</html>
